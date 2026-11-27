@@ -252,13 +252,44 @@ def main() -> None:
                          "settings_changed": bool(changed)})
             print(f"        {name:20s} default={dm['accuracy']:.4f} ({dm['correct']}/440)  "
                   f"tuned={tm['accuracy']:.4f} ({tm['correct']}/440)")
+
+        # ---------------- Stage 4: transparency check (NOT used for any choice) ---------------- #
+        # Shows what the best-found settings would have scored had they been used anyway,
+        # including ensembles rebuilt from every member's best setting. Reported for
+        # openness only: choosing settings by their test score would leak the test set.
+        print("[check] best-found settings, adopted or not (reported, not used for selection)")
+        best_bases = {s["model"]: clone(defaults[s["model"]]).set_params(**s["best_params"])
+                      for s in summary if s["model"] in BASE_MODELS}
+        ens_best = build_ensembles(best_bases)
+        check = []
+        for name in [*BASE_MODELS, *ens_best]:
+            s = next(x for x in summary if x["model"] == name)
+            if name in ens_best:
+                cv = cross_val_score(pipe(ens_best[name], memory=cache), X_tr, y_tr, cv=skf, n_jobs=-1)
+                cv_mean, cv_std, model_d, model_b = cv.mean(), cv.std(), ens_default[name], ens_best[name]
+            else:
+                cv_mean, cv_std = s["best_cv_mean"], s["best_cv_std"]
+                model_d, model_b = defaults[name], best_bases[name]
+            dm = test_metrics(model_d, X_tr, y_tr, X_te, y_te)
+            bm = test_metrics(model_b, X_tr, y_tr, X_te, y_te)
+            check.append({"model": name, "best_params": s["best_params"] if name in BASE_MODELS
+                          else "every member at its best-found setting",
+                          "default_cv_mean": s["default_cv_mean"], "default_cv_std": s["default_cv_std"],
+                          "best_cv_mean": float(cv_mean), "best_cv_std": float(cv_std),
+                          "default_test_correct": dm["correct"], "best_test_correct": bm["correct"],
+                          "default_test_accuracy": dm["accuracy"], "best_test_accuracy": bm["accuracy"],
+                          "adopted": s["adopted"]})
+            print(f"        {name:20s} CV best={cv_mean:.4f}±{cv_std:.4f}  "
+                  f"test default={dm['correct']}/440 best={bm['correct']}/440")
     finally:
         shutil.rmtree(cache, ignore_errors=True)
 
     summary_df = pd.DataFrame(summary)
     summary_df.to_csv(OUT_DIR / "summary.csv", index=False)
     pd.DataFrame(rows).to_csv(OUT_DIR / "test_comparison.csv", index=False)
-    report.update({"summary": summary, "test_comparison": rows, "cv_folds": CV_FOLDS,
+    pd.DataFrame(check).to_csv(OUT_DIR / "best_settings_check.csv", index=False)
+    report.update({"summary": summary, "test_comparison": rows, "best_settings_check": check,
+                   "cv_folds": CV_FOLDS,
                    "n_train": int(len(X_tr)), "n_test": int(len(X_te)),
                    "seconds": float(time.time() - t0)})
     with open(OUT_DIR / "tuning.json", "w") as f:
