@@ -1,8 +1,8 @@
 """
 Hyperparameter tuning experiment for the Explainable Crop Recommendation System.
 
-This is a CHECK on the fixed, benchmark-derived settings used in train_model.py,
-not a replacement for them. It answers one question: would tuning each model's
+This is a CHECK on the fixed starting settings used in train_model.py (library
+defaults, with 200 trees for Random Forest), not a replacement for them. It answers one question: would tuning each model's
 hyperparameters have meaningfully changed the results?
 
 Protocol (fixed before running):
@@ -12,10 +12,10 @@ Protocol (fixed before running):
   3. Scaling and hybrid feature fusion are re-fitted inside every CV fold
      (sklearn Pipeline), so the validation fold never leaks into preprocessing.
   4. Grid search tests parameter combinations together, not one at a time.
-  5. Grids are centred on the benchmark settings used in train_model.py.
+  5. Every grid contains the starting setting used in train_model.py.
   6. Adoption rule: a tuned setting is adopted only if its CV mean accuracy beats
-     the benchmark setting's CV mean by more than the benchmark's CV standard
-     deviation. Otherwise the benchmark setting is kept.
+     the starting setting's CV mean by more than the starting setting's CV standard
+     deviation. Otherwise the starting setting is kept.
   7. The test set is used ONCE, at the very end, to report default vs tuned
      models side by side.
 
@@ -65,11 +65,11 @@ CV_FOLDS = 10
 
 
 # ------------------------------------------------------------------ #
-# Benchmark settings (identical to train_model.py) and search grids.
+# Starting settings (identical to train_model.py) and search grids.
 # n_jobs=1 inside models; parallelism happens across CV folds/combos.
 # ------------------------------------------------------------------ #
 def xgb(**kw):
-    base = dict(n_estimators=200, max_depth=6, learning_rate=0.1, eval_metric="mlogloss",
+    base = dict(n_estimators=100, max_depth=6, learning_rate=0.3, eval_metric="mlogloss",
                 tree_method="hist", random_state=RANDOM_STATE, verbosity=0, n_jobs=1)
     base.update(kw)
     return XGBClassifier(**base)
@@ -102,7 +102,7 @@ BASE_MODELS = {
     "XGBoost": (
         xgb(),
         {"n_estimators": [100, 200, 300], "max_depth": [3, 6, 9],
-         "learning_rate": [0.05, 0.1, 0.2]},
+         "learning_rate": [0.05, 0.1, 0.2, 0.3]},
     ),
     # Bagging is not a stand-alone baseline; it is tuned because it is a base
     # learner inside the Second Stacking ensemble.
@@ -226,7 +226,7 @@ def main() -> None:
                 tu = d
             summary.append({
                 "model": name, "combinations": 1 + int(any_member_tuned[name]),
-                "default_params": "benchmark members", "default_cv_mean": float(d.mean()),
+                "default_params": "starting members", "default_cv_mean": float(d.mean()),
                 "default_cv_std": float(d.std()),
                 "best_params": "tuned members" if any_member_tuned[name] else "no member changed",
                 "best_cv_mean": float(tu.mean()), "best_cv_std": float(tu.std()),
