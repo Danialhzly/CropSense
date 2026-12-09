@@ -7,7 +7,7 @@ import streamlit as st
 
 from utils.explainer import load_recommender
 from utils.preprocessing import BASE_FEATURES, dataframe_to_raw
-from utils.styles import CROP_EMOJI, page_header
+from utils.styles import CROP_EMOJI, FEATURE_INPUTS, page_header
 
 
 def render(model_ready: bool) -> None:
@@ -24,7 +24,8 @@ def render(model_ready: bool) -> None:
 
     if uploaded is None:
         st.markdown('<div class="empty-state-card" style="margin-top:1rem;"><div class="icon">📄</div>'
-                    '<b>No file uploaded yet.</b><br>Upload a CSV with the columns N, P, K, temperature, humidity, ph and rainfall.</div>',
+                    '<b>No file uploaded yet.</b><br>Upload a CSV with the columns N, P, K, temperature, humidity, ph and rainfall. '
+                    'Values must be within the same limits as the sliders on the Predict page.</div>',
                     unsafe_allow_html=True)
         return
 
@@ -40,10 +41,41 @@ def render(model_ready: bool) -> None:
                  icon=":material/error:")
         return
 
-    df = df.dropna(subset=BASE_FEATURES).reset_index(drop=True)
-    if len(df) == 0:
-        st.warning("No valid rows found after removing empty values.", icon=":material/warning:")
-        return
+    # Check every row with the same limits as the sliders on the Predict page. Rows with an empty,
+    # non-numeric or out-of-range value are skipped and listed, instead of crashing the page or
+    # giving a recommendation for impossible values.
+    numeric = df[BASE_FEATURES].apply(pd.to_numeric, errors="coerce")
+    problems = []
+    for i in range(len(df)):
+        reasons = []
+        for key, label, lo, hi, *_ in FEATURE_INPUTS:
+            raw, v = df.at[i, key], numeric.at[i, key]
+            if pd.isna(raw) or (isinstance(raw, str) and not raw.strip()):
+                reasons.append(f"{label} is empty")
+            elif pd.isna(v):
+                reasons.append(f"{label} is not a number ('{raw}')")
+            elif not lo <= v <= hi:
+                reasons.append(f"{label} is {v:g}, outside the allowed {lo:g} to {hi:g}")
+        if reasons:
+            problems.append((i + 1, "; ".join(reasons)))
+    bad_rows = {r - 1 for r, _ in problems}
+    df = numeric.assign(**{c: df[c] for c in df.columns if c not in BASE_FEATURES})
+    if "Row" in df.columns:
+        df = df.rename(columns={"Row": "Row (from file)"})
+    df.insert(0, "Row", range(1, len(df) + 1))           # row number as in the uploaded file
+    df = df[[i not in bad_rows for i in range(len(df))]].reset_index(drop=True)
+
+    if problems:
+        msg = (f"{len(problems)} row(s) were skipped because a value is empty, not a number, or outside "
+               "the range the model was trained on (the same limits as the Predict page sliders).")
+        if len(df) == 0:
+            st.error("No valid rows to predict. " + msg, icon=":material/error:")
+        else:
+            st.warning(msg, icon=":material/warning:")
+        with st.expander("Show the skipped rows"):
+            st.dataframe(pd.DataFrame(problems, columns=["Row", "Problem"]), hide_index=True, width="stretch")
+        if len(df) == 0:
+            return
 
     rec = load_recommender()
     X_raw = dataframe_to_raw(df)
@@ -51,7 +83,6 @@ def render(model_ready: bool) -> None:
     confidences = proba.max(axis=1)
 
     out = df.copy()
-    out.insert(0, "Row", out.index + 1)
     out["Recommended Crop"] = [str(c).capitalize() for c in labels]
     out["Confidence (%)"] = confidences * 100
 

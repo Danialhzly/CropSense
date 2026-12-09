@@ -1,0 +1,177 @@
+{
+ "nav": [
+  {
+   "nav": "home",
+   "active": "Home",
+   "error": false
+  },
+  {
+   "nav": "single",
+   "active": "Predict",
+   "error": false
+  },
+  {
+   "nav": "check",
+   "active": "Check Crop",
+   "error": false
+  },
+  {
+   "nav": "batch",
+   "active": "Batch",
+   "error": false
+  },
+  {
+   "nav": "performance",
+   "active": "Dashboard",
+   "error": false
+  },
+  {
+   "nav": "about",
+   "active": "Home",
+   "error": false
+  },
+  {
+   "nav": "xyz",
+   "active": "Home",
+   "error": false
+  }
+ ],
+ "sliders": [
+  {
+   "feature": "N",
+   "min_reached": 0,
+   "max_reached": 140,
+   "expected": [
+    0,
+    140
+   ]
+  },
+  {
+   "feature": "P",
+   "min_reached": 5,
+   "max_reached": 145,
+   "expected": [
+    5,
+    145
+   ]
+  },
+  {
+   "feature": "K",
+   "min_reached": 5,
+   "max_reached": 205,
+   "expected": [
+    5,
+    205
+   ]
+  },
+  {
+   "feature": "temperature",
+   "min_reached": 8,
+   "max_reached": 44,
+   "expected": [
+    8,
+    44
+   ]
+  },
+  {
+   "feature": "humidity",
+   "min_reached": 14,
+   "max_reached": 100,
+   "expected": [
+    14,
+    100
+   ]
+  },
+  {
+   "feature": "ph",
+   "min_reached": 3.5,
+   "max_reached": 10,
+   "expected": [
+    3.5,
+    10
+   ]
+  },
+  {
+   "feature": "rainfall",
+   "min_reached": 20,
+   "max_reached": 300,
+   "expected": [
+    20,
+    300
+   ]
+  }
+ ],
+ "text_inputs_on_predict": 0,
+ "confidence": [
+  {
+   "band": "high",
+   "inputs_set": [
+    70,
+    92,
+    110,
+    23.3,
+    86.4,
+    6.4,
+    97
+   ],
+   "crop": "Banana",
+   "alert": "check_circle High confidence (94.4%). The model is very sure about this recommendation. Th",
+   "kind": "green (success)",
+   "seconds": 41
+  },
+  {
+   "band": "moderate",
+   "inputs_set": [
+    20,
+    36,
+    28,
+    25.9,
+    68.1,
+    7,
+    73
+   ],
+   "crop": "Mothbeans",
+   "alert": "info Moderate confidence (68.6%). This crop is a reasonable match, but consider the altern",
+   "kind": "blue (info)",
+   "seconds": 31
+  },
+  {
+   "band": "low",
+   "inputs_set": [
+    61,
+    101,
+    128,
+    23.2,
+    87.5,
+    6.3,
+    100
+   ],
+   "crop": "Apple",
+   "alert": "warning Low confidence (35.8%). The values don't strongly match any single crop. Please do",
+   "kind": "yellow (warning)",
+   "seconds": 50
+  }
+ ],
+ "check_crop": {
+  "ph_set": 8.5,
+  "risk": "Medium risk",
+  "sulphur": true,
+  "ammonium": false
+ },
+ "dashboard": [
+  {
+   "tab": "Model comparison",
+   "error": false
+  },
+  {
+   "tab": "Confusion matrix",
+   "error": false
+  },
+  {
+   "tab": "Full metrics",
+   "error": false
+  }
+ ],
+ "batch_download": 1,
+ "page_errors": 0
+}

@@ -41,8 +41,7 @@ SOIL_ADVICE = {
                    "uptake of magnesium and calcium.",
     ("ph", "low"): "Your soil is **too acidic**. Apply **agricultural lime** (for example ground "
                    "magnesium limestone, GML) to raise the pH.",
-    ("ph", "high"): "Your soil is **too alkaline**. Apply **elemental sulphur** or an acidifying "
-                    "fertiliser (such as ammonium sulphate) to lower the pH.",
+    ("ph", "high"): "Your soil is **too alkaline**. Apply **elemental sulphur** to lower the pH.",
 }
 
 CLIMATE_RISK = {
