@@ -84,20 +84,20 @@ def _shap_narrative(shap_factors, crop: str) -> str:
 
     sentences = []
     if favor:
-        names = " and ".join(f"**{g['label'].lower()}**" for g in favor)
+        names = " and ".join(f"<b>{g['label'].lower()}</b>" for g in favor)
         sentences.append(
-            f"Your {names} matched well with what **{crop}** typically needs — "
+            f"Your {names} matched well with what <b>{crop}</b> typically needs — "
             f"these were the biggest reasons it was recommended."
         )
     if against:
-        names = " and ".join(f"**{g['label'].lower()}**" for g in against)
+        names = " and ".join(f"<b>{g['label'].lower()}</b>" for g in against)
         sentences.append(
-            f"Your {names} was a little outside the usual range for **{crop}**, which pulled "
+            f"Your {names} was a little outside the usual range for <b>{crop}</b>, which pulled "
             f"slightly against the recommendation — though not enough to change it."
         )
     if not sentences:
         sentences.append(
-            f"Your soil and climate values were an even, balanced match for **{crop}** overall."
+            f"Your soil and climate values were an even, balanced match for <b>{crop}</b> overall."
         )
     return " ".join(sentences)
 

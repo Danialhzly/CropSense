@@ -1,8 +1,16 @@
 """
 Train the Explainable Crop Recommendation System.
 
-This script implements the full offline pipeline described in Chapter 3,
-replicating the methodology of Ahmed et al. (2025).
+This script implements the full offline pipeline described in Chapter 3. The model
+designs (two stacking ensembles and a voting ensemble on hybrid fused features) follow
+Ahmed et al. (2025), who did not report hyperparameter values.
+
+Starting settings ("default settings" in the thesis):
+  - every model uses the scikit-learn / XGBoost library defaults,
+  - except Random Forest, which uses 200 trees (the library default is 100; 10-fold CV
+    on the training set gives the same accuracy for 100 and 200 trees, see tune_models.py),
+  - Logistic Regression uses max_iter=1000 so the solver always converges.
+tune_models.py then checks whether any other setting is meaningfully better.
 
 Pipeline (the eleven-phase methodology, condensed to code):
   1.  Load and clean the Kaggle dataset
@@ -63,6 +71,7 @@ CV_FOLDS = 10
 
 # ------------------------------------------------------------------ #
 # Model builders — every model matches the Chapter 3 specification.
+# XGBoost settings below are the XGBoost library defaults, written out explicitly.
 # ------------------------------------------------------------------ #
 def build_baselines() -> dict:
     """The 6 baseline classifiers."""
@@ -79,7 +88,7 @@ def build_baselines() -> dict:
         "KNN": KNeighborsClassifier(n_neighbors=5, metric="minkowski"),
         "Naive Bayes": GaussianNB(),
         "XGBoost": XGBClassifier(
-            n_estimators=200, max_depth=6, learning_rate=0.1,
+            n_estimators=100, max_depth=6, learning_rate=0.3,
             eval_metric="mlogloss", tree_method="hist",
             random_state=RANDOM_STATE, verbosity=0,
         ),
@@ -125,7 +134,7 @@ def build_voting() -> VotingClassifier:
         estimators=[
             ("lr", LogisticRegression(max_iter=1000, random_state=RANDOM_STATE)),
             ("xgb", XGBClassifier(
-                n_estimators=200, max_depth=6, learning_rate=0.1,
+                n_estimators=100, max_depth=6, learning_rate=0.3,
                 eval_metric="mlogloss", tree_method="hist",
                 random_state=RANDOM_STATE, verbosity=0)),
             ("rf", RandomForestClassifier(
