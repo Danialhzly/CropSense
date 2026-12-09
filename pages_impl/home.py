@@ -12,7 +12,7 @@ FEATURE_FUSION_IMG = "app/static/feature-fusion.jpg"
 STACKING_IMG = "app/static/stacking.jpg"
 SHAP_IMG = "app/static/shap.jpg"
 
-# Champion -> home-page description, kept consistent with about.py wording.
+# Champion -> home-page description.
 _CHAMP_COPY = {
     "First Stacking": (
         "A First Stacking ensemble combines KNN, Random Forest, and Naive Bayes through a "
@@ -74,7 +74,7 @@ def render(model_ready: bool) -> None:
         </div>
         <div class="hero-actions reveal reveal-3">
             <a class="btn-pill btn-pill-primary" href="?nav=single" target="_self">Get a recommendation →</a>
-            <a class="btn-pill btn-pill-secondary" href="?nav=about" target="_self">How it works</a>
+            <a class="btn-pill btn-pill-secondary" href="#how-it-works" target="_self">How it works</a>
         </div>
         <div class="reveal reveal-4">{live_chip}</div>
     </div>
@@ -95,7 +95,7 @@ def render(model_ready: bool) -> None:
 
     # How it works — 3 steps
     st.markdown("""
-    <div style="text-align:center; margin-top:0.5rem;">
+    <div id="how-it-works" style="text-align:center; margin-top:0.5rem;">
         <span class="eyebrow">How it works</span>
         <h2 style="border:none; margin-top:0.2rem;">From soil test to decision in three steps</h2>
     </div>
@@ -214,6 +214,7 @@ def render(model_ready: bool) -> None:
                 <h5>Product</h5>
                 <div class="site-footer-links">
                     <a href="?nav=single" target="_self">Single prediction</a>
+                    <a href="?nav=check" target="_self">Check my crop</a>
                     <a href="?nav=batch" target="_self">Batch prediction</a>
                     <a href="?nav=performance" target="_self">Model performance</a>
                 </div>
@@ -221,7 +222,6 @@ def render(model_ready: bool) -> None:
             <div>
                 <h5>Research</h5>
                 <div class="site-footer-links">
-                    <a href="?nav=about" target="_self">Methodology</a>
                     <a href="?nav=performance" target="_self">Benchmark results</a>
                 </div>
             </div>

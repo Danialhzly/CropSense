@@ -3,7 +3,7 @@ CropSense — An Explainable Crop Recommendation System
 Using Hybrid Feature Fusion and Stacking Ensemble Learning.
 
 Streamlit dashboard entry point. Five pages, routed via a top navbar:
-    Home · Predict · Batch · Dashboard · About
+    Home · Predict · Check Crop · Batch · Dashboard
 
 Run:
     streamlit run app.py
@@ -46,7 +46,6 @@ NAV_ITEMS = [
     ("check", "Check Crop"),
     ("batch", "Batch"),
     ("performance", "Dashboard"),
-    ("about", "About"),
 ]
 NAV_SLUGS = {slug for slug, _ in NAV_ITEMS}
 
@@ -95,6 +94,3 @@ elif current == "batch":
 elif current == "performance":
     from pages_impl import performance
     performance.render(MODEL_READY)
-elif current == "about":
-    from pages_impl import about
-    about.render()

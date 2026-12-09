@@ -343,11 +343,6 @@ div[data-testid="stExpander"] {
 }
 .empty-state-card .icon { font-size: 2.4rem; margin-bottom: 0.8rem; }
 
-/* about page */
-.about-section { padding: 1.6rem 0; border-top: 1px solid var(--border); }
-.about-section:first-of-type { border-top: none; }
-.about-section h3 { font-size: 1.25rem; margin-bottom: 0.6rem; }
-.about-section p { color: var(--text-secondary); line-height: 1.7; font-size: 1rem; }
 .arch-flow { display: flex; align-items: center; gap: 0.5rem; margin: 1.4rem 0; flex-wrap: wrap; }
 .arch-step { background: white; border: 1px solid var(--border); border-radius: 12px; padding: 0.6rem 0.9rem; font-size: 0.82rem; font-weight: 700; text-align: center; }
 .arch-step.green { background: var(--primary); color: white; border: none; }

@@ -38,8 +38,8 @@ FYP WEBSITE/
     ├── home.py
     ├── single_prediction.py
     ├── batch_prediction.py
-    ├── performance.py
-    └── about.py
+    ├── check_crop.py
+    └── performance.py
 ```
 
 ## Setup
@@ -73,9 +73,9 @@ FYP WEBSITE/
 
 1. **Home** — project overview
 2. **Predict** — enter 7 values, get a crop recommendation with a probability chart and SHAP explanation
-3. **Batch** — upload a CSV to get recommendations for many rows at once
-4. **Dashboard** — accuracy comparison of all 9 models, confusion matrix, full metrics table
-5. **About** — methodology and technology explanation
+3. **Check Crop** — choose the crop you want to plant and get a suitability score, soil advice, climate risks and a risk level
+4. **Batch** — upload a CSV to get recommendations for many rows at once
+5. **Dashboard** — accuracy comparison of all 9 models, confusion matrix, full metrics table
 
 ## Notes
 
