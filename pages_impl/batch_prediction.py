@@ -57,7 +57,7 @@ def render(model_ready: bool) -> None:
             elif not lo <= v <= hi:
                 reasons.append(f"{label} is {v:g}, outside the allowed {lo:g} to {hi:g}")
         if reasons:
-            problems.append((i + 1, "; ".join(reasons)))
+            problems.append((i + 1, ", ".join(reasons)))
     bad_rows = {r - 1 for r, _ in problems}
     df = numeric.assign(**{c: df[c] for c in df.columns if c not in BASE_FEATURES})
     if "Row" in df.columns:
