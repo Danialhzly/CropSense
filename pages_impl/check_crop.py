@@ -41,8 +41,7 @@ SOIL_ADVICE = {
                    "uptake of magnesium and calcium.",
     ("ph", "low"): "Your soil is **too acidic**. Apply **agricultural lime** (for example ground "
                    "magnesium limestone, GML) to raise the pH.",
-    ("ph", "high"): "Your soil is **too alkaline**. Apply **elemental sulphur** or an acidifying "
-                    "fertiliser (such as ammonium sulphate) to lower the pH.",
+    ("ph", "high"): "Your soil is **too alkaline**. Apply **elemental sulphur** to lower the pH.",
 }
 
 CLIMATE_RISK = {
@@ -124,7 +123,7 @@ def _typicality(crop: str, values: dict) -> float:
 
 
 def _bold(text: str) -> str:
-    """The advice text uses **bold**; convert it to HTML because it is rendered inside HTML cards."""
+    """The advice text uses **bold**. Convert it to HTML because it is rendered inside HTML cards."""
     return re.sub(r"\*\*(.+?)\*\*", r"<b>\1</b>", text)
 
 
@@ -241,7 +240,7 @@ def _render_result(r: dict) -> None:
                f"your 7 values scores 100% when it is inside the usual range for {name}, and less the further "
                f"outside it is. **Typicality check ({r['typ_now'] * 100:.0f}%):** a Naive Bayes model learned what "
                f"{name} land normally looks like and scores how typical your 7 values are together. Fixing the "
-               f"soil can only raise the score; climate values stay as they are.")
+               f"soil can only raise the score. Climate values stay as they are.")
     best, best_p = r["model_best"]
     label = "<b>Model check (compares all 22 crops):</b>"
     if best == crop and best_p >= 0.6:
@@ -262,7 +261,7 @@ def _render_result(r: dict) -> None:
     if soil_issues:
         for x in soil_issues:
             st.markdown(f"""<div class="cc-item">{_bold(SOIL_ADVICE[(x['key'], x['status'])])}
-                <span class="meta">{LABELS[x['key']]}: yours is {_fmt(x['key'], x['value'])};
+                <span class="meta">{LABELS[x['key']]}: yours is {_fmt(x['key'], x['value'])}, and
                 {name} usually grows at {_fmt(x['key'], x['lo'])} to {_fmt(x['key'], x['hi'])}.</span></div>""",
                         unsafe_allow_html=True)
     else:
@@ -275,7 +274,7 @@ def _render_result(r: dict) -> None:
         for x in climate_issues:
             text = CLIMATE_RISK[(x["key"], x["status"])].format(crop=name)
             st.markdown(f"""<div class="cc-item risk">{_bold(text)}
-                <span class="meta">{LABELS[x['key']]}: yours is {_fmt(x['key'], x['value'])};
+                <span class="meta">{LABELS[x['key']]}: yours is {_fmt(x['key'], x['value'])}, and
                 {name} usually grows at {_fmt(x['key'], x['lo'])} to {_fmt(x['key'], x['hi'])}.</span></div>""",
                         unsafe_allow_html=True)
     else:

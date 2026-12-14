@@ -217,6 +217,6 @@ def render(model_ready: bool) -> None:
                 st.markdown("Which values drove this recommendation:")
                 st.plotly_chart(_shap_chart(result["shap_factors"]), width="stretch",
                                 config={"displayModeBar": False})
-                st.caption("Green bars push toward the recommended crop; red bars push away. "
-                           "MI/RFE mean the same value picked up by a different feature-selection method; "
+                st.caption("Green bars push toward the recommended crop and red bars push away. "
+                           "MI and RFE mean the same value picked up by a different feature-selection method. "
                            "PCA is a blended pattern across several values.")

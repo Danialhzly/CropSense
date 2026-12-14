@@ -1,0 +1,1178 @@
+{
+ "B_recommendation": {
+  "cases": [
+   {
+    "crop": "apple",
+    "inputs": {
+     "N": 24.0,
+     "P": 137.0,
+     "K": 200.0,
+     "temperature": 22.7,
+     "humidity": 92.3,
+     "ph": 5.9,
+     "rainfall": 112.0
+    },
+    "predicted": "apple",
+    "confidence": 0.9735764561735633,
+    "rank": 1,
+    "top1": true,
+    "top3": true
+   },
+   {
+    "crop": "banana",
+    "inputs": {
+     "N": 101.0,
+     "P": 82.0,
+     "K": 50.0,
+     "temperature": 27.5,
+     "humidity": 80.5,
+     "ph": 5.9,
+     "rainfall": 105.0
+    },
+    "predicted": "banana",
+    "confidence": 0.973704469464132,
+    "rank": 1,
+    "top1": true,
+    "top3": true
+   },
+   {
+    "crop": "blackgram",
+    "inputs": {
+     "N": 41.0,
+     "P": 67.0,
+     "K": 19.0,
+     "temperature": 29.5,
+     "humidity": 64.7,
+     "ph": 7.2,
+     "rainfall": 68.0
+    },
+    "predicted": "blackgram",
+    "confidence": 0.977657759235161,
+    "rank": 1,
+    "top1": true,
+    "top3": true
+   },
+   {
+    "crop": "chickpea",
+    "inputs": {
+     "N": 39.0,
+     "P": 68.0,
+     "K": 79.0,
+     "temperature": 18.9,
+     "humidity": 16.6,
+     "ph": 7.4,
+     "rainfall": 79.0
+    },
+    "predicted": "chickpea",
+    "confidence": 0.9739252664266527,
+    "rank": 1,
+    "top1": true,
+    "top3": true
+   },
+   {
+    "crop": "coconut",
+    "inputs": {
+     "N": 24.0,
+     "P": 15.0,
+     "K": 30.0,
+     "temperature": 27.4,
+     "humidity": 94.8,
+     "ph": 6.0,
+     "rainfall": 172.0
+    },
+    "predicted": "coconut",
+    "confidence": 0.9747902798036803,
+    "rank": 1,
+    "top1": true,
+    "top3": true
+   },
+   {
+    "crop": "coffee",
+    "inputs": {
+     "N": 103.0,
+     "P": 29.0,
+     "K": 30.0,
+     "temperature": 25.7,
+     "humidity": 57.4,
+     "ph": 6.8,
+     "rainfall": 156.0
+    },
+    "predicted": "coffee",
+    "confidence": 0.9775515108495693,
+    "rank": 1,
+    "top1": true,
+    "top3": true
+   },
+   {
+    "crop": "cotton",
+    "inputs": {
+     "N": 115.0,
+     "P": 46.0,
+     "K": 19.0,
+     "temperature": 23.8,
+     "humidity": 80.4,
+     "ph": 6.9,
+     "rainfall": 81.0
+    },
+    "predicted": "cotton",
+    "confidence": 0.9639917096232022,
+    "rank": 1,
+    "top1": true,
+    "top3": true
+   },
+   {
+    "crop": "grapes",
+    "inputs": {
+     "N": 26.0,
+     "P": 133.0,
+     "K": 201.0,
+     "temperature": 24.3,
+     "humidity": 81.6,
+     "ph": 6.0,
+     "rainfall": 70.0
+    },
+    "predicted": "grapes",
+    "confidence": 0.9734350711602573,
+    "rank": 1,
+    "top1": true,
+    "top3": true
+   },
+   {
+    "crop": "jute",
+    "inputs": {
+     "N": 78.0,
+     "P": 47.0,
+     "K": 40.0,
+     "temperature": 24.9,
+     "humidity": 78.9,
+     "ph": 6.7,
+     "rainfall": 177.0
+    },
+    "predicted": "jute",
+    "confidence": 0.9618620432093835,
+    "rank": 1,
+    "top1": true,
+    "top3": true
+   },
+   {
+    "crop": "kidneybeans",
+    "inputs": {
+     "N": 22.0,
+     "P": 67.0,
+     "K": 20.0,
+     "temperature": 20.1,
+     "humidity": 21.3,
+     "ph": 5.7,
+     "rainfall": 107.0
+    },
+    "predicted": "kidneybeans",
+    "confidence": 0.9738348317090333,
+    "rank": 1,
+    "top1": true,
+    "top3": true
+   },
+   {
+    "crop": "lentil",
+    "inputs": {
+     "N": 14.0,
+     "P": 68.0,
+     "K": 20.0,
+     "temperature": 24.8,
+     "humidity": 64.0,
+     "ph": 7.0,
+     "rainfall": 46.0
+    },
+    "predicted": "lentil",
+    "confidence": 0.9755037355208568,
+    "rank": 1,
+    "top1": true,
+    "top3": true
+   },
+   {
+    "crop": "maize",
+    "inputs": {
+     "N": 76.0,
+     "P": 49.0,
+     "K": 20.0,
+     "temperature": 23.1,
+     "humidity": 64.1,
+     "ph": 6.3,
+     "rainfall": 84.0
+    },
+    "predicted": "maize",
+    "confidence": 0.977716045629439,
+    "rank": 1,
+    "top1": true,
+    "top3": true
+   },
+   {
+    "crop": "mango",
+    "inputs": {
+     "N": 21.0,
+     "P": 28.0,
+     "K": 31.0,
+     "temperature": 31.0,
+     "humidity": 50.2,
+     "ph": 5.7,
+     "rainfall": 95.0
+    },
+    "predicted": "mango",
+    "confidence": 0.9740493202315637,
+    "rank": 1,
+    "top1": true,
+    "top3": true
+   },
+   {
+    "crop": "mothbeans",
+    "inputs": {
+     "N": 22.0,
+     "P": 47.0,
+     "K": 20.0,
+     "temperature": 28.2,
+     "humidity": 53.7,
+     "ph": 7.3,
+     "rainfall": 49.0
+    },
+    "predicted": "mothbeans",
+    "confidence": 0.9828614746406499,
+    "rank": 1,
+    "top1": true,
+    "top3": true
+   },
+   {
+    "crop": "mungbean",
+    "inputs": {
+     "N": 22.0,
+     "P": 47.0,
+     "K": 20.0,
+     "temperature": 28.4,
+     "humidity": 86.1,
+     "ph": 6.7,
+     "rainfall": 50.0
+    },
+    "predicted": "mungbean",
+    "confidence": 0.9739073196381242,
+    "rank": 1,
+    "top1": true,
+    "top3": true
+   },
+   {
+    "crop": "muskmelon",
+    "inputs": {
+     "N": 102.0,
+     "P": 18.0,
+     "K": 50.0,
+     "temperature": 28.9,
+     "humidity": 92.0,
+     "ph": 6.3,
+     "rainfall": 25.0
+    },
+    "predicted": "muskmelon",
+    "confidence": 0.9734217954168602,
+    "rank": 1,
+    "top1": true,
+    "top3": true
+   },
+   {
+    "crop": "orange",
+    "inputs": {
+     "N": 19.0,
+     "P": 16.0,
+     "K": 10.0,
+     "temperature": 22.3,
+     "humidity": 92.0,
+     "ph": 7.0,
+     "rainfall": 111.0
+    },
+    "predicted": "orange",
+    "confidence": 0.976886506229875,
+    "rank": 1,
+    "top1": true,
+    "top3": true
+   },
+   {
+    "crop": "papaya",
+    "inputs": {
+     "N": 50.0,
+     "P": 59.0,
+     "K": 50.0,
+     "temperature": 33.8,
+     "humidity": 92.8,
+     "ph": 6.7,
+     "rainfall": 134.0
+    },
+    "predicted": "papaya",
+    "confidence": 0.9793187151638909,
+    "rank": 1,
+    "top1": true,
+    "top3": true
+   },
+   {
+    "crop": "pigeonpeas",
+    "inputs": {
+     "N": 20.0,
+     "P": 70.0,
+     "K": 20.0,
+     "temperature": 28.8,
+     "humidity": 46.9,
+     "ph": 5.7,
+     "rainfall": 158.0
+    },
+    "predicted": "pigeonpeas",
+    "confidence": 0.9804352885509737,
+    "rank": 1,
+    "top1": true,
+    "top3": true
+   },
+   {
+    "crop": "pomegranate",
+    "inputs": {
+     "N": 18.0,
+     "P": 20.0,
+     "K": 40.0,
+     "temperature": 22.4,
+     "humidity": 89.8,
+     "ph": 6.5,
+     "rainfall": 108.0
+    },
+    "predicted": "pomegranate",
+    "confidence": 0.9747082124478481,
+    "rank": 1,
+    "top1": true,
+    "top3": true
+   },
+   {
+    "crop": "rice",
+    "inputs": {
+     "N": 80.0,
+     "P": 46.0,
+     "K": 40.0,
+     "temperature": 23.8,
+     "humidity": 82.2,
+     "ph": 6.4,
+     "rainfall": 233.0
+    },
+    "predicted": "rice",
+    "confidence": 0.9738927229064888,
+    "rank": 1,
+    "top1": true,
+    "top3": true
+   },
+   {
+    "crop": "watermelon",
+    "inputs": {
+     "N": 98.0,
+     "P": 18.0,
+     "K": 50.0,
+     "temperature": 25.4,
+     "humidity": 85.5,
+     "ph": 6.5,
+     "rainfall": 50.0
+    },
+    "predicted": "watermelon",
+    "confidence": 0.9737003584893323,
+    "rank": 1,
+    "top1": true,
+    "top3": true
+   }
+  ],
+  "top1": 22,
+  "top3": 22,
+  "n": 22,
+  "pass_rule": "expected crop in top 3 for at least 20 of 22"
+ },
+ "C_shap": {
+  "cases": [
+   {
+    "crop": "apple",
+    "distinctive": [
+     "potassium",
+     "phosphorus"
+    ],
+    "shap_top3": [
+     "potassium",
+     "phosphorus",
+     "humidity"
+    ],
+    "pass": true
+   },
+   {
+    "crop": "banana",
+    "distinctive": [
+     "nitrogen",
+     "phosphorus"
+    ],
+    "shap_top3": [
+     "phosphorus",
+     "potassium",
+     "nitrogen"
+    ],
+    "pass": true
+   },
+   {
+    "crop": "blackgram",
+    "distinctive": [
+     "pH",
+     "temperature"
+    ],
+    "shap_top3": [
+     "rainfall",
+     "humidity",
+     "nitrogen"
+    ],
+    "pass": false
+   },
+   {
+    "crop": "chickpea",
+    "distinctive": [
+     "humidity",
+     "temperature"
+    ],
+    "shap_top3": [
+     "humidity",
+     "potassium",
+     "PCA pattern"
+    ],
+    "pass": true
+   },
+   {
+    "crop": "coconut",
+    "distinctive": [
+     "rainfall",
+     "phosphorus"
+    ],
+    "shap_top3": [
+     "humidity",
+     "potassium",
+     "rainfall"
+    ],
+    "pass": true
+   },
+   {
+    "crop": "coffee",
+    "distinctive": [
+     "nitrogen",
+     "rainfall"
+    ],
+    "shap_top3": [
+     "humidity",
+     "nitrogen",
+     "rainfall"
+    ],
+    "pass": true
+   },
+   {
+    "crop": "cotton",
+    "distinctive": [
+     "nitrogen",
+     "potassium"
+    ],
+    "shap_top3": [
+     "nitrogen",
+     "potassium",
+     "humidity"
+    ],
+    "pass": true
+   },
+   {
+    "crop": "grapes",
+    "distinctive": [
+     "potassium",
+     "phosphorus"
+    ],
+    "shap_top3": [
+     "potassium",
+     "phosphorus",
+     "humidity"
+    ],
+    "pass": true
+   },
+   {
+    "crop": "jute",
+    "distinctive": [
+     "rainfall",
+     "nitrogen"
+    ],
+    "shap_top3": [
+     "rainfall",
+     "potassium",
+     "humidity"
+    ],
+    "pass": true
+   },
+   {
+    "crop": "kidneybeans",
+    "distinctive": [
+     "humidity",
+     "temperature"
+    ],
+    "shap_top3": [
+     "humidity",
+     "potassium",
+     "PCA pattern"
+    ],
+    "pass": true
+   },
+   {
+    "crop": "lentil",
+    "distinctive": [
+     "rainfall",
+     "nitrogen"
+    ],
+    "shap_top3": [
+     "rainfall",
+     "humidity",
+     "nitrogen"
+    ],
+    "pass": true
+   },
+   {
+    "crop": "maize",
+    "distinctive": [
+     "nitrogen",
+     "potassium"
+    ],
+    "shap_top3": [
+     "nitrogen",
+     "humidity",
+     "potassium"
+    ],
+    "pass": true
+   },
+   {
+    "crop": "mango",
+    "distinctive": [
+     "temperature",
+     "humidity"
+    ],
+    "shap_top3": [
+     "humidity",
+     "potassium",
+     "rainfall"
+    ],
+    "pass": true
+   },
+   {
+    "crop": "mothbeans",
+    "distinctive": [
+     "pH",
+     "rainfall"
+    ],
+    "shap_top3": [
+     "humidity",
+     "phosphorus",
+     "rainfall"
+    ],
+    "pass": true
+   },
+   {
+    "crop": "mungbean",
+    "distinctive": [
+     "rainfall",
+     "nitrogen"
+    ],
+    "shap_top3": [
+     "humidity",
+     "rainfall",
+     "potassium"
+    ],
+    "pass": true
+   },
+   {
+    "crop": "muskmelon",
+    "distinctive": [
+     "rainfall",
+     "nitrogen"
+    ],
+    "shap_top3": [
+     "rainfall",
+     "humidity",
+     "potassium"
+    ],
+    "pass": true
+   },
+   {
+    "crop": "orange",
+    "distinctive": [
+     "phosphorus",
+     "humidity"
+    ],
+    "shap_top3": [
+     "potassium",
+     "humidity",
+     "phosphorus"
+    ],
+    "pass": true
+   },
+   {
+    "crop": "papaya",
+    "distinctive": [
+     "temperature",
+     "humidity"
+    ],
+    "shap_top3": [
+     "humidity",
+     "potassium",
+     "phosphorus"
+    ],
+    "pass": true
+   },
+   {
+    "crop": "pigeonpeas",
+    "distinctive": [
+     "humidity",
+     "pH"
+    ],
+    "shap_top3": [
+     "rainfall",
+     "humidity",
+     "potassium"
+    ],
+    "pass": true
+   },
+   {
+    "crop": "pomegranate",
+    "distinctive": [
+     "phosphorus",
+     "nitrogen"
+    ],
+    "shap_top3": [
+     "potassium",
+     "phosphorus",
+     "rainfall"
+    ],
+    "pass": true
+   },
+   {
+    "crop": "rice",
+    "distinctive": [
+     "rainfall",
+     "nitrogen"
+    ],
+    "shap_top3": [
+     "rainfall",
+     "humidity",
+     "potassium"
+    ],
+    "pass": true
+   },
+   {
+    "crop": "watermelon",
+    "distinctive": [
+     "nitrogen",
+     "phosphorus"
+    ],
+    "shap_top3": [
+     "rainfall",
+     "phosphorus",
+     "potassium"
+    ],
+    "pass": true
+   }
+  ],
+  "passed": 21,
+  "n": 22,
+  "rule": "at least one of the crop\u2019s two most distinctive features (largest distance from the average of all crops, in standard deviations) is among the top 3 positive SHAP contributors",
+  "rice_check": {
+   "top3": [
+    "rainfall",
+    "humidity",
+    "potassium"
+   ],
+   "rainfall_and_humidity_in_top3": true
+  },
+  "apple_check": {
+   "top3": [
+    "potassium",
+    "phosphorus",
+    "humidity"
+   ],
+   "temperature_and_humidity_in_top3": false
+  }
+ },
+ "D_confidence": {
+  "cases": [
+   {
+    "pair": [
+     "apple",
+     "cotton"
+    ],
+    "weight": 0.5,
+    "inputs": {
+     "N": 70.0,
+     "P": 92.0,
+     "K": 110.0,
+     "temperature": 23.3,
+     "humidity": 86.4,
+     "ph": 6.4,
+     "rainfall": 97.0
+    },
+    "confidence": 0.9441247085408631,
+    "band": "high",
+    "message": "success",
+    "expected": "success",
+    "pass": true
+   },
+   {
+    "pair": [
+     "jute",
+     "mothbeans"
+    ],
+    "weight": 0.7,
+    "inputs": {
+     "N": 61.0,
+     "P": 47.0,
+     "K": 34.0,
+     "temperature": 25.9,
+     "humidity": 71.3,
+     "ph": 6.9,
+     "rainfall": 138.0
+    },
+    "confidence": 0.9060912316123156,
+    "band": "high",
+    "message": "success",
+    "expected": "success",
+    "pass": true
+   },
+   {
+    "pair": [
+     "chickpea",
+     "pomegranate"
+    ],
+    "weight": 0.7,
+    "inputs": {
+     "N": 33.0,
+     "P": 54.0,
+     "K": 67.0,
+     "temperature": 19.9,
+     "humidity": 38.6,
+     "ph": 7.1,
+     "rainfall": 88.0
+    },
+    "confidence": 0.9033021184924467,
+    "band": "high",
+    "message": "success",
+    "expected": "success",
+    "pass": true
+   },
+   {
+    "pair": [
+     "mothbeans",
+     "pomegranate"
+    ],
+    "weight": 0.6,
+    "inputs": {
+     "N": 20.0,
+     "P": 36.0,
+     "K": 28.0,
+     "temperature": 25.9,
+     "humidity": 68.1,
+     "ph": 7.0,
+     "rainfall": 73.0
+    },
+    "confidence": 0.6857847755087243,
+    "band": "moderate",
+    "message": "info",
+    "expected": "info",
+    "pass": true
+   },
+   {
+    "pair": [
+     "jute",
+     "mothbeans"
+    ],
+    "weight": 0.5,
+    "inputs": {
+     "N": 50.0,
+     "P": 47.0,
+     "K": 30.0,
+     "temperature": 26.6,
+     "humidity": 66.3,
+     "ph": 7.0,
+     "rainfall": 113.0
+    },
+    "confidence": 0.7921038718537161,
+    "band": "moderate",
+    "message": "info",
+    "expected": "info",
+    "pass": true
+   },
+   {
+    "pair": [
+     "chickpea",
+     "pomegranate"
+    ],
+    "weight": 0.5,
+    "inputs": {
+     "N": 28.0,
+     "P": 44.0,
+     "K": 60.0,
+     "temperature": 20.6,
+     "humidity": 53.2,
+     "ph": 6.9,
+     "rainfall": 93.0
+    },
+    "confidence": 0.7506435374492331,
+    "band": "moderate",
+    "message": "info",
+    "expected": "info",
+    "pass": true
+   },
+   {
+    "pair": [
+     "apple",
+     "cotton"
+    ],
+    "weight": 0.6,
+    "inputs": {
+     "N": 61.0,
+     "P": 101.0,
+     "K": 128.0,
+     "temperature": 23.2,
+     "humidity": 87.5,
+     "ph": 6.3,
+     "rainfall": 100.0
+    },
+    "confidence": 0.3584756537934577,
+    "band": "low",
+    "message": "warning",
+    "expected": "warning",
+    "pass": true
+   },
+   {
+    "pair": [
+     "mothbeans",
+     "pomegranate"
+    ],
+    "weight": 0.5,
+    "inputs": {
+     "N": 20.0,
+     "P": 34.0,
+     "K": 30.0,
+     "temperature": 25.3,
+     "humidity": 71.7,
+     "ph": 6.9,
+     "rainfall": 78.0
+    },
+    "confidence": 0.5334801946115176,
+    "band": "low",
+    "message": "warning",
+    "expected": "warning",
+    "pass": true
+   },
+   {
+    "pair": [
+     "jute",
+     "mothbeans"
+    ],
+    "weight": 0.4,
+    "inputs": {
+     "N": 44.0,
+     "P": 47.0,
+     "K": 28.0,
+     "temperature": 26.9,
+     "humidity": 63.8,
+     "ph": 7.1,
+     "rainfall": 100.0
+    },
+    "confidence": 0.4686303492696654,
+    "band": "low",
+    "message": "warning",
+    "expected": "warning",
+    "pass": true
+   },
+   {
+    "band": "boundary",
+    "confidence": 0.9,
+    "message": "success",
+    "expected": "success",
+    "pass": true
+   },
+   {
+    "band": "boundary",
+    "confidence": 0.8999,
+    "message": "info",
+    "expected": "info",
+    "pass": true
+   },
+   {
+    "band": "boundary",
+    "confidence": 0.6,
+    "message": "info",
+    "expected": "info",
+    "pass": true
+   },
+   {
+    "band": "boundary",
+    "confidence": 0.5999,
+    "message": "warning",
+    "expected": "warning",
+    "pass": true
+   }
+  ],
+  "passed": 13,
+  "n": 13
+ },
+ "E_check_crop": {
+  "rice_ranges": {
+   "N": [
+    60.0,
+    98.0
+   ],
+   "P": [
+    35.0,
+    59.0
+   ],
+   "K": [
+    35.0,
+    45.0
+   ],
+   "temperature": [
+    20.280071196,
+    26.7320648
+   ],
+   "humidity": [
+    80.2836292685,
+    84.596094307
+   ],
+   "ph": [
+    5.10852711445,
+    7.63356763765
+   ],
+   "rainfall": [
+    185.19743799,
+    290.71034247500006
+   ]
+  },
+  "cases": [
+   {
+    "case": "Rice, all values typical",
+    "inputs": {
+     "N": 80.0,
+     "P": 46.0,
+     "K": 40.0,
+     "temperature": 23.8,
+     "humidity": 82.2,
+     "ph": 6.4,
+     "rainfall": 233.0
+    },
+    "risk": "low",
+    "expected_risk": "low",
+    "flags": [],
+    "expected_flags": [],
+    "now": 1.0,
+    "after": 1.0,
+    "advice": [],
+    "pass": true
+   },
+   {
+    "case": "Rice, soil too acidic (pH 4.6)",
+    "inputs": {
+     "N": 80.0,
+     "P": 46.0,
+     "K": 40.0,
+     "temperature": 23.8,
+     "humidity": 82.2,
+     "ph": 4.6,
+     "rainfall": 233.0
+    },
+    "risk": "medium",
+    "expected_risk": "medium",
+    "flags": [
+     [
+      "ph",
+      "low"
+     ]
+    ],
+    "expected_flags": [
+     [
+      "ph",
+      "low"
+     ]
+    ],
+    "now": 0.9857142857142858,
+    "after": 1.0,
+    "advice": [
+     "Your soil is **too acidic**. Apply **agricultural lime** (for example ground magnesium limestone, GML) to raise the pH."
+    ],
+    "pass": true
+   },
+   {
+    "case": "Rice, soil too alkaline (pH 8.5)",
+    "inputs": {
+     "N": 80.0,
+     "P": 46.0,
+     "K": 40.0,
+     "temperature": 23.8,
+     "humidity": 82.2,
+     "ph": 8.5,
+     "rainfall": 233.0
+    },
+    "risk": "medium",
+    "expected_risk": "medium",
+    "flags": [
+     [
+      "ph",
+      "high"
+     ]
+    ],
+    "expected_flags": [
+     [
+      "ph",
+      "high"
+     ]
+    ],
+    "now": 0.9742857142857142,
+    "after": 1.0,
+    "advice": [
+     "Your soil is **too alkaline**. Apply **elemental sulphur** to lower the pH."
+    ],
+    "pass": true
+   },
+   {
+    "case": "Rice, too much nitrogen (N 140)",
+    "inputs": {
+     "N": 140,
+     "P": 46.0,
+     "K": 40.0,
+     "temperature": 23.8,
+     "humidity": 82.2,
+     "ph": 6.4,
+     "rainfall": 233.0
+    },
+    "risk": "medium",
+    "expected_risk": "medium",
+    "flags": [
+     [
+      "N",
+      "high"
+     ]
+    ],
+    "expected_flags": [
+     [
+      "N",
+      "high"
+     ]
+    ],
+    "now": 0.44001986256659775,
+    "after": 1.0,
+    "advice": [
+     "**Hold back nitrogen fertiliser** this season. Too much nitrogen causes excessive leafy growth and weak stems."
+    ],
+    "pass": true
+   },
+   {
+    "case": "Rice, too little potassium (K 10)",
+    "inputs": {
+     "N": 80.0,
+     "P": 46.0,
+     "K": 10,
+     "temperature": 23.8,
+     "humidity": 82.2,
+     "ph": 6.4,
+     "rainfall": 233.0
+    },
+    "risk": "medium",
+    "expected_risk": "medium",
+    "flags": [
+     [
+      "K",
+      "low"
+     ]
+    ],
+    "expected_flags": [
+     [
+      "K",
+      "low"
+     ]
+    ],
+    "now": 0.4285714286016201,
+    "after": 1.0,
+    "advice": [
+     "Add a **potash fertiliser** (for example muriate of potash, MOP)."
+    ],
+    "pass": true
+   },
+   {
+    "case": "Rice, one climate value out (rainfall 120 mm)",
+    "inputs": {
+     "N": 80.0,
+     "P": 46.0,
+     "K": 40.0,
+     "temperature": 23.8,
+     "humidity": 82.2,
+     "ph": 6.4,
+     "rainfall": 120
+    },
+    "risk": "medium",
+    "expected_risk": "medium",
+    "flags": [
+     [
+      "rainfall",
+      "low"
+     ]
+    ],
+    "expected_flags": [
+     [
+      "rainfall",
+      "low"
+     ]
+    ],
+    "now": 0.8616462546892372,
+    "after": 0.8616462546892372,
+    "advice": [],
+    "pass": true
+   },
+   {
+    "case": "Rice, two climate values out (temperature 35 \u00b0C, rainfall 120 mm)",
+    "inputs": {
+     "N": 80.0,
+     "P": 46.0,
+     "K": 40.0,
+     "temperature": 35.0,
+     "humidity": 82.2,
+     "ph": 6.4,
+     "rainfall": 120
+    },
+    "risk": "high",
+    "expected_risk": "high",
+    "flags": [
+     [
+      "temperature",
+      "high"
+     ],
+     [
+      "rainfall",
+      "low"
+     ]
+    ],
+    "expected_flags": [
+     [
+      "temperature",
+      "high"
+     ],
+     [
+      "rainfall",
+      "low"
+     ]
+    ],
+    "now": 0.3849186257128637,
+    "after": 0.3849186257128637,
+    "advice": [],
+    "pass": true
+   }
+  ],
+  "passed": 7,
+  "n": 7
+ },
+ "F_traceability": {
+  "N:low": "Add a **nitrogen fertiliser** (for example urea).",
+  "N:high": "**Hold back nitrogen fertiliser** this season. Too much nitrogen causes excessive leafy growth and weak stems.",
+  "P:low": "Add a **phosphate fertiliser** (for example triple superphosphate or rock phosphate).",
+  "P:high": "**Skip phosphate fertiliser** this season. Excess phosphorus can block the uptake of other nutrients.",
+  "K:low": "Add a **potash fertiliser** (for example muriate of potash, MOP).",
+  "K:high": "**Skip potash fertiliser** this season. Excess potassium can reduce the uptake of magnesium and calcium.",
+  "ph:low": "Your soil is **too acidic**. Apply **agricultural lime** (for example ground magnesium limestone, GML) to raise the pH.",
+  "ph:high": "Your soil is **too alkaline**. Apply **elemental sulphur** to lower the pH."
+ }
+}
